@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "homework_ref": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
